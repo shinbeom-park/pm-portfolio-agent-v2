@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>비품나루 예약 흐름 설계</title>
+<style>
+@font-face { font-family: "Wanted Sans"; src: url("../../.claude/skills/pm-portfolio/assets/fonts/WantedSans-400.woff2"); font-weight: 400; }
+@font-face { font-family: "Wanted Sans"; src: url("../../.claude/skills/pm-portfolio/assets/fonts/WantedSans-700.woff2"); font-weight: 700; }
+
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { word-break: keep-all; margin: 0; background: #edf1ed; color: #182c26; font: 26px/1.55 "Wanted Sans", sans-serif; }
+.slide { width: 1280px; height: 720px; padding: 72px 90px; background: #fafbf6; break-after: page; }
+.slide:last-child { break-after: auto; }
+header, footer { color: #36594c; font-size: 21px; }
+footer { font-size: 16px; }
+h1, h2 { text-wrap: balance; font-size: 52px; line-height: 1.25; max-width: 1000px; margin: 30px 0 42px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 28px; }
+th, td { text-align: left; padding: 15px; border-bottom: 2px solid #b6c8bd; }
+strong { color: #19684e; }
+</style>
+<body>
+<section class="slide">
+<header>비품나루 · 가상 서비스 사례</header>
+<h1>수령 시간을 먼저 정하면 예약할 수 있는 비품만 보인다</h1>
+<table>
+<tr><th>기존 흐름</th><td>품목 선택 → 수령 가능 시간 확인</td></tr>
+<tr><th>변경 흐름</th><td>수령 시간 선택 → 대여 가능한 품목 선택</td></tr>
+</table>
+<p>PM은 수령 시간을 품목 목록의 조회 조건으로 정했다.</p>
+<footer>근거 F1 · F2</footer>
+</section>
+<section class="slide">
+<header>비품나루 · 가상 사용성 점검</header>
+<h2>예약을 완료한 과업이 15건에서 20건으로 늘었다</h2>
+<table>
+<tr><th>화면</th><th>예약 과업</th><th>예약 확인 화면 도달</th></tr>
+<tr><td>기존</td><td>24건</td><td>15건</td></tr>
+<tr><td>변경</td><td>24건</td><td><strong>20건</strong></td></tr>
+</table>
+<p>두 흐름을 같은 조건에서 점검하고 예약 확인 화면에 도달하면 완료로 집계했다.</p>
+<footer>근거 F3 · F4</footer>
+</section>
+</body>
+</html>

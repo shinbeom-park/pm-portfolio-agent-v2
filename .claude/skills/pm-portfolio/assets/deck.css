@@ -1,0 +1,281 @@
+/* PM 포트폴리오 장표 스타일. 1920x1080, 글꼴 하나, 강조색 하나.
+   PDF에서 깨지므로 흐림이 있는 box-shadow와 filter를 쓰지 않는다(테두리는 0 0 0 1.5px처럼 흐림 0으로). */
+@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-400.woff2") format("woff2");font-weight:400;font-display:block}@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-500.woff2") format("woff2");font-weight:500;font-display:block}@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-600.woff2") format("woff2");font-weight:600;font-display:block}@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-700.woff2") format("woff2");font-weight:700;font-display:block}@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-800.woff2") format("woff2");font-weight:800;font-display:block}
+:root{
+  --ink:#14161A; --sub:#565C66; --mute:#8A909A; --line:#E3E5E9; --stage:#F1F2F4; --paper:#FFFFFF;
+  --pt:#FF5A1F; --pt-ink:#DB4409; --pt-soft:#FFEFE7; --ok:#0E8A5F;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#C9CCD1}
+body{font-family:"Wanted Sans","Pretendard",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;word-break:keep-all;font-feature-settings:"tnum" 1,"ss06" 1}
+@page{size:1920px 1080px;margin:0}
+.slide{position:relative;width:1920px;height:1080px;background:var(--paper);overflow:hidden;page-break-after:always;break-after:page;margin:0 auto 24px}
+@media print{html,body{background:#fff}.slide{margin:0}}
+b,strong{font-weight:700}
+.a{position:absolute}
+.num{font-weight:800;letter-spacing:-.035em;line-height:1}
+
+/* ── 장의 틀: 위 줄(어디쯤인지), 제목, 아래 줄 ── */
+.top{position:absolute;left:88px;right:88px;top:52px;height:32px;display:flex;align-items:center;justify-content:space-between;font-size:18px;color:var(--mute);font-weight:500}
+.top .who{color:var(--ink);font-weight:700;letter-spacing:-.01em}
+.top .who span{color:var(--mute);font-weight:500;margin-left:14px}
+.trail{display:flex;gap:26px;align-items:center}
+.trail i{font-style:normal;position:relative}
+.trail i.on{color:var(--ink);font-weight:700}
+.trail i.on::before{content:"";position:absolute;left:50%;top:-12px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--pt)}
+.h{position:absolute;left:88px;top:128px;font-size:56px;line-height:1.26;font-weight:800;letter-spacing:-.028em;max-width:1744px}
+.h em{font-style:normal;color:var(--pt)}
+.pg{position:absolute;right:88px;bottom:44px;font-size:17px;color:var(--mute);font-weight:500}
+.src{position:absolute;left:88px;bottom:44px;font-size:16px;color:var(--mute);font-weight:400;max-width:1560px;line-height:1.45}
+.roles{position:absolute;left:88px;bottom:40px;display:flex;gap:26px;align-items:center;font-size:18px;color:var(--sub);font-weight:500}
+.roles span.t{display:inline-flex;gap:10px;align-items:center}
+
+/* ── 조각 ── */
+.tag{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:15px;font-size:16px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.tag.me{background:var(--ink);color:#fff}
+.tag.team{background:#fff;color:var(--sub);box-shadow:inset 0 0 0 1.5px #C9CDD3}
+.stage{position:absolute;background:var(--stage);border-radius:28px}
+.phone{position:absolute;border-radius:46px;background:#14161A;padding:9px}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:38px;background:#fff}
+.phone.sm{border-radius:36px;padding:7px}.phone.sm img{border-radius:30px}
+.flow-arrow{position:absolute;width:48px;height:48px;border-radius:24px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.lab{font-size:18px;font-weight:700;color:var(--mute);letter-spacing:-.005em}
+
+/* ── 1 개요: 왼쪽 글, 오른쪽 실제 화면 ── */
+.sl-overview .name{left:88px;top:140px;font-size:26px;font-weight:700;color:var(--pt-ink);letter-spacing:-.01em}
+.sl-overview .title{left:88px;top:182px;font-size:66px;line-height:1.2;font-weight:800;letter-spacing:-.032em}
+.sl-overview .meta{left:88px;top:432px;width:896px;display:grid;grid-template-columns:112px 1fr;row-gap:22px;font-size:22px;line-height:1.5;align-items:start}
+.sl-overview .meta dt{color:var(--mute);font-weight:600;padding-top:1px}
+.sl-overview .meta dd{color:var(--ink);font-weight:500}
+.sl-overview .rr{display:grid;grid-template-columns:72px 1fr auto;column-gap:10px;align-items:center;height:58px;border-bottom:1px solid var(--line)}
+.sl-overview .rr:first-child{border-top:1px solid var(--line)}
+.sl-overview .rr b{font-weight:800}
+.sl-overview .rr .tl{display:flex;gap:6px}
+a{color:inherit;text-decoration:none}
+a.lk{text-decoration:underline;text-decoration-color:#B9BEC6;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.sl-overview .rr .tl i{font-style:normal;font-size:16px;font-weight:600;color:var(--sub);background:var(--stage);border-radius:8px;padding:4px 9px;white-space:nowrap}
+.sl-overview .nums{left:88px;bottom:104px;width:896px;display:flex;border-top:2px solid var(--ink);padding-top:22px}
+.sl-overview .nums>div{flex:1}
+.sl-overview .nums .num{font-size:54px}
+.sl-overview .nums .num small{font-size:24px;font-weight:700;letter-spacing:-.01em;margin-left:3px}
+.sl-overview .nums p{margin-top:12px;font-size:19px;color:var(--ink);font-weight:700;line-height:1.4;letter-spacing:-.01em}
+.sl-overview .nums p span{display:block;font-size:17px;color:var(--sub);font-weight:500;margin-top:2px;letter-spacing:0}
+.sl-overview .stage{left:1010px;top:128px;width:822px;height:848px}
+.sl-overview .cap{left:1010px;top:876px;width:822px;display:flex;justify-content:center;align-items:center;gap:12px;font-size:18px;color:var(--sub);font-weight:500}
+.sl-overview .cap i{font-style:normal;font-size:15px;font-weight:700;color:var(--ink);background:#fff;border-radius:8px;padding:5px 10px;white-space:nowrap}
+
+/* ── 2 전체 흐름: 사이클마다 문제, 만든 것, 결과, 역할 ── */
+.sl-cycles .grid{left:88px;top:318px;width:1744px;display:grid;grid-template-columns:176px 523px 523px 522px;column-gap:0}
+.sl-cycles .grid>div{padding:24px 26px 24px 0;border-top:1px solid var(--line)}
+.sl-cycles .grid>.rh{font-size:20px;color:var(--ink);font-weight:800;letter-spacing:-.015em;padding-top:27px}
+.sl-cycles .grid>.c{padding-left:30px;border-left:1px solid var(--line)}
+.sl-cycles .grid>.hd{border-top:0;padding-top:0;padding-bottom:18px}
+.sl-cycles .cy{display:flex;align-items:baseline;gap:14px}
+.sl-cycles .cy b{font-size:34px;font-weight:800;letter-spacing:-.03em}
+.sl-cycles .cy span{font-size:19px;color:var(--sub);font-weight:600}
+.sl-cycles .ms{font-size:16px;color:var(--mute);font-weight:500;margin-top:5px}
+.sl-cycles .q{font-size:24px;line-height:1.42;font-weight:700;letter-spacing:-.018em}
+.sl-cycles .m{font-size:20px;line-height:1.5;color:var(--sub);font-weight:500}
+.sl-cycles .d{display:flex;gap:28px}
+.sl-cycles .d .num{font-size:50px}
+.sl-cycles .d .num small{font-size:24px;font-weight:700}
+.sl-cycles .d p{font-size:17px;color:var(--sub);margin-top:8px;font-weight:500;line-height:1.35}
+.sl-cycles .d .hot .num{color:var(--pt)}
+.sl-cycles .nx{font-size:19px;font-weight:700;color:var(--ink);margin-top:14px;line-height:1.4}
+.sl-cycles .nx i{font-style:normal;color:var(--pt-ink);margin-right:8px}
+.sl-cycles .q3{font-size:20px;line-height:1.5;font-weight:700;letter-spacing:-.012em}
+.sl-cycles .m2{font-size:17px;line-height:1.45;color:var(--sub);font-weight:500;margin-top:10px}
+.sl-cycles .grid>.me{background:var(--stage);border-top:0;padding:22px 22px 22px 30px}
+.sl-cycles .grid>.me.rh{padding-left:22px;padding-top:28px;border-radius:18px 0 0 18px}
+.sl-cycles .grid>.me.last{border-radius:0 18px 18px 0}
+.sl-cycles .grid>.me.c{border-left:2px solid #D3D7DD}
+.sl-cycles .chips{display:flex;flex-wrap:wrap;gap:7px 6px}
+.sl-cycles .chips span{background:#fff;border-radius:10px;padding:7px 12px;font-size:18px;font-weight:600;white-space:nowrap;letter-spacing:-.01em}
+
+/* ── 3 문제 정의: 문제 상황 → 문제 정의 → 가설과 선택 ── */
+.sl-problem .lb{left:88px;top:316px}
+.sl-problem .facts{left:88px;top:352px;width:690px}
+.sl-problem .fact{display:grid;grid-template-columns:226px 1fr;align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.sl-problem .fact:last-child{border-bottom:1px solid var(--line)}
+.sl-problem .fact .num{font-size:64px}
+.sl-problem .fact .num small{font-size:32px;font-weight:700}
+.sl-problem .fact p{font-size:22px;line-height:1.5;font-weight:600;letter-spacing:-.012em}
+.sl-problem .fact p span{display:block;font-size:16px;color:var(--mute);font-weight:500;margin-top:6px;letter-spacing:0}
+.sl-problem .pb{left:880px;top:316px;width:952px;height:322px;background:var(--ink);color:#fff;border-radius:28px;padding:34px 38px}
+.sl-problem .pb .lab{color:#9BA1AB}
+.sl-problem .pb .st{font-size:34px;font-weight:800;letter-spacing:-.025em;margin-top:10px;line-height:1.35}
+.sl-problem .swap{display:flex;align-items:stretch;gap:16px;margin-top:30px}
+.sl-problem .swap .bx{flex:1;background:#24272D;border-radius:16px;padding:18px 22px;font-size:20px;line-height:1.45;font-weight:600}
+.sl-problem .swap .bx span{display:block;color:#9BA1AB;font-size:16px;font-weight:500;margin-bottom:4px}
+.sl-problem .swap .x{font-size:19px;font-weight:800;color:var(--pt);white-space:nowrap;text-align:center;line-height:1.35;align-self:center}
+.sl-problem .hy{left:880px;top:676px;width:952px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sl-problem .hy>div{border-top:2px solid var(--ink);padding-top:18px}
+.sl-problem .hy h4{font-size:19px;font-weight:800;margin-bottom:10px}
+.sl-problem .hy p{font-size:20px;line-height:1.55;color:var(--sub);font-weight:500}
+.sl-problem .hy p b{color:var(--ink)}
+.sl-problem .alt{margin-top:12px;font-size:17px;line-height:1.6;color:var(--sub);font-weight:500}
+.sl-problem .alt b{display:block;color:var(--mute);font-weight:700;font-size:16px;margin-bottom:2px}
+.sl-problem .rl{left:88px;width:770px;display:flex;gap:10px;align-items:flex-start;font-size:18px;color:var(--sub);font-weight:500;line-height:1.5}
+
+/* ── 4 첫 검증: 왼쪽 퍼널과 사용자 목소리 → 오른쪽 다시 정의한 문제 ── */
+.fn .row{display:grid;grid-template-columns:150px 1fr;align-items:center;position:relative}
+.fn .row .nm{font-size:21px;font-weight:600;color:var(--sub)}
+.fn .row .bar{border-radius:10px;background:var(--ink);position:relative}
+.fn .row .bar b{position:absolute;left:100%;margin-left:14px;top:50%;transform:translateY(-50%);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.fn .row .bar b small{font-size:17px;font-weight:600;color:var(--mute);margin-left:8px;letter-spacing:0}
+.fn .row.hot .bar{background:var(--pt)}.fn .row.hot .bar b{color:var(--pt-ink)}
+.fn .row.sub .bar{background:#C9CDD3}
+.fnh{left:88px;font-size:19px;font-weight:800;color:var(--mute)}
+.fnh span{font-weight:600;margin-left:10px;font-size:17px}
+.sl-verify .fnh{top:330px}
+.sl-verify .fn{left:88px;top:357px;width:800px}
+.sl-verify .fn .row{height:74px}
+.sl-verify .fn .row .bar{height:50px}
+.sl-verify .fn .row .bar b{font-size:26px}
+.sl-verify .gap{position:absolute;left:310px;top:14px;font-size:19px;font-weight:700;color:var(--pt-ink);line-height:1.4;padding-left:16px;border-left:3px solid var(--pt)}
+.sl-verify .voice{left:88px;top:764px;width:790px;border-left:3px solid var(--ink);padding:4px 0 4px 26px}
+.sl-verify .voice p{font-size:22px;line-height:1.6;font-weight:500;letter-spacing:-.012em}
+.sl-verify .voice span{display:block;margin-top:12px;font-size:17px;color:var(--mute);font-weight:500}
+.sl-verify .re{left:990px;top:330px;width:842px}
+.sl-verify .re h4{font-size:19px;font-weight:800;color:var(--mute);margin-bottom:14px}
+.sl-verify .v{border-radius:20px;padding:22px 26px;font-size:23px;line-height:1.45;font-weight:700;letter-spacing:-.015em}
+.sl-verify .v span{display:block;font-size:16px;font-weight:600;margin-bottom:6px}
+.sl-verify .v1{background:var(--stage);color:var(--sub)}.sl-verify .v1 span{color:var(--mute)}
+.sl-verify .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.sl-verify .two .v{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink);font-size:21px}
+.sl-verify .two .v span{color:var(--pt-ink)}
+.sl-verify .two .v small{display:block;font-size:17px;color:var(--ink);font-weight:600;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);line-height:1.45}
+.sl-verify .two .v small i{font-style:normal;display:block;color:var(--mute);font-size:15px;font-weight:700;margin-bottom:2px}
+.sl-verify .mine{left:990px;top:706px;width:842px;background:var(--pt-soft);border-radius:20px;padding:20px 26px 20px}
+.sl-verify .mine p{font-size:17.5px;line-height:1.52;font-weight:500;margin-top:9px;letter-spacing:-.01em}
+.sl-verify .mine .tag{display:flex;width:max-content;margin:0 0 10px 0}
+.sl-verify .mine p:first-of-type{margin-top:0}
+
+/* ── 5 만든 제품: 실제 화면 넷과 한 줄 설명 ── */
+.sl-product .stage{left:88px;top:290px;width:1744px;height:601px}
+.sl-product .ph{top:320px;width:250px;height:541px}
+.sl-product .cap{position:absolute;top:908px;width:380px;text-align:left}
+.sl-product .cap b{display:block;font-size:22px;font-weight:800;letter-spacing:-.015em}
+.sl-product .cap p{font-size:18px;line-height:1.45;color:var(--sub);font-weight:500;margin-top:6px}
+.sl-product .cap i{font-style:normal;color:var(--pt-ink);font-weight:800;margin-right:8px}
+
+/* ── 6 만든 방식: 다섯 단계와 실제 문서 둘 ── */
+.sl-method .steps{left:88px;top:316px;width:1744px;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.sl-method .st{position:relative;padding:0 26px 0 0}
+.sl-method .st .n{width:44px;height:44px;border-radius:22px;background:var(--ink);color:#fff;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.sl-method .st.ai .n{background:var(--pt)}
+.sl-method .st::after{content:"";position:absolute;left:58px;right:14px;top:21px;height:2px;background:var(--line)}
+.sl-method .st:last-child::after{display:none}
+.sl-method .st h4{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:20px;line-height:1.35}
+.sl-method .st p{font-size:18.5px;line-height:1.5;color:var(--sub);font-weight:500;margin-top:8px}
+.sl-method .st .who{display:inline-block;margin-top:12px;font-size:16px;font-weight:700;color:var(--mute)}
+.sl-method .st.ai .who{color:var(--pt-ink)}
+.sl-method .doc{position:absolute;top:610px;height:344px;background:var(--stage);border-radius:24px;padding:28px 32px}
+.sl-method .doc h5{font-size:21px;font-weight:800;letter-spacing:-.015em}
+.sl-method .doc h5 span{font-size:16px;color:var(--mute);font-weight:600;margin-left:10px}
+.sl-method .paper{background:#fff;border-radius:14px;margin-top:16px;padding:6px 20px}
+.sl-method .paper .r{display:grid;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.4;font-weight:500}
+.sl-method .paper .r:last-child{border-bottom:0}
+.sl-method .qa .r{grid-template-columns:150px 1fr 74px}
+.sl-method .qa .r i{font-style:normal;color:var(--ok);font-weight:700;text-align:right}
+.sl-method .sig .r{grid-template-columns:30px 1fr 230px}
+.sl-method .sig .r em{width:14px;height:14px;border-radius:7px;display:block}
+.sl-method .sig .r span{color:var(--sub);text-align:right;font-weight:600}
+.sl-method .doc .cp{font-size:17px;color:var(--sub);font-weight:500;margin-top:14px;line-height:1.45}
+
+/* ── 7 지표 설계: 왼쪽 세 단계, 오른쪽 실제 대시보드와 판단 하나 ── */
+.sl-data .lst{left:88px;top:318px;width:700px}
+.sl-data .it{display:grid;grid-template-columns:54px 1fr;padding:18px 0;border-top:1px solid var(--line)}
+.sl-data .it .n{font-size:22px;font-weight:800;color:var(--mute)}
+.sl-data .it h4{font-size:23px;font-weight:800;letter-spacing:-.018em}
+.sl-data .it p{font-size:18.5px;line-height:1.52;color:var(--sub);font-weight:500;margin-top:6px}
+.sl-data .it p b{color:var(--ink)}
+.sl-data .ev{left:88px;top:790px;width:700px;display:flex;align-items:center;gap:20px;border-top:2px solid var(--ink);padding-top:20px}
+.sl-data .ev .num{font-size:58px}
+.sl-data .ev .num small{font-size:26px;font-weight:700}
+.sl-data .ev .ar{font-size:34px;color:var(--mute);font-weight:300}
+.sl-data .ev p{font-size:18px;color:var(--sub);font-weight:500;line-height:1.5;margin-left:8px}
+.sl-data .ev p b{color:var(--ink)}
+.sl-data .win{left:862px;top:318px;width:970px;height:426px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1.5px var(--line)}
+.sl-data .win .bar{height:38px;background:#ECEEF1;display:flex;align-items:center;gap:8px;padding:0 16px;font-size:15px;color:var(--mute);font-weight:600}
+.sl-data .win .bar i{width:11px;height:11px;border-radius:6px;background:#CDD1D7;display:block}
+.sl-data .win img{display:block;width:100%}
+.sl-data .fix{left:862px;top:768px;width:970px;background:var(--pt-soft);border-radius:20px;padding:22px 28px 22px}
+.sl-data .fix p{font-size:18px;line-height:1.52;font-weight:500;margin-top:8px;letter-spacing:-.01em}
+.sl-data .fix .fm{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:17px;font-weight:700}
+.sl-data .fix .fm span{background:#fff;border-radius:8px;padding:5px 11px}
+.sl-data .fix .fm span.x{color:var(--mute);text-decoration:line-through;font-weight:600}
+.sl-data .fix .fm span.o{background:var(--pt);color:#fff}
+.sl-data .fix .fm em{font-style:normal;color:var(--ink);font-weight:800;white-space:nowrap}
+.sl-data .fix .fm span{white-space:nowrap}
+
+/* ── 8 다음 결정: 왼쪽 퍼널 → 오른쪽 병목마다 근거 데이터와 채택 ── */
+.sl-decide .fn{left:88px;top:352px;width:800px}
+.sl-decide .fn .row{height:68px}
+.sl-decide .fn .row .bar{height:50px}
+.sl-decide .fn .row .bar b{font-size:25px}
+.sl-decide .df{left:88px;width:800px;font-size:16px;color:var(--mute);font-weight:500}
+.sl-decide .mt{left:88px;width:800px;display:flex;gap:10px;align-items:flex-start;font-size:18px;line-height:1.5;color:var(--sub);font-weight:500}
+.sl-decide .q14{left:88px;top:842px;width:800px;border-top:1px solid var(--line);padding-top:18px}
+.sl-decide .q14 h5{font-size:19px;font-weight:800}
+.sl-decide .q14 h5 span{color:var(--mute);font-weight:600;margin-left:10px;font-size:17px}
+.sl-decide .dots{display:flex;gap:6px;align-items:flex-end;height:46px;margin-top:10px}
+.sl-decide .dots i{flex:1;background:#C9CDD3;border-radius:5px 5px 0 0;display:block}
+.sl-decide .dots i:first-child,.sl-decide .dots i:last-child{background:var(--ink)}
+.sl-decide .dl{display:flex;justify-content:space-between;font-size:16px;margin-top:8px}
+.sl-decide .dl i{font-style:normal;color:var(--mute);font-weight:500;margin-right:10px}
+.sl-decide .dl b{color:var(--ink);font-weight:800}
+.sl-decide .dec{position:absolute;left:980px;width:852px;border-radius:24px;background:var(--stage);padding:26px 30px}
+.sl-decide .dec h4{font-size:23px;font-weight:800;letter-spacing:-.018em}
+.sl-decide .dec h4 span{color:var(--pt-ink);margin-right:10px}
+.sl-decide .dec .g{display:grid;grid-template-columns:92px 1fr;row-gap:9px;margin-top:14px;font-size:18px;line-height:1.5;width:492px}
+.sl-decide .dec .g dt{font-weight:700;color:var(--mute)}
+.sl-decide .dec .g dd{font-weight:500}
+.sl-decide .dec .g dd b{font-weight:800}
+.sl-decide .dec .g dd b.pt{color:var(--pt-ink)}
+.sl-decide .dec .g dd small{display:block;font-size:16px;line-height:1.45;color:var(--mute);font-weight:500;margin-top:1px}
+.sl-decide .dec .g dd i.need{font-style:normal;display:inline-block;margin-left:10px;padding:1px 9px;border-radius:8px;background:var(--pt);color:#fff;font-size:14px;font-weight:800;line-height:1.5;vertical-align:2px}
+.sl-decide .mt small{display:block;font-size:16px;line-height:1.45;color:var(--mute);margin-top:2px}
+.sl-decide .dec img{position:absolute;right:30px;top:50%;transform:translateY(-50%);width:278px;border-radius:14px;box-shadow:0 0 0 1.5px var(--line)}
+
+/* ── 9 결과와 회고: 확인한 것, 확인하지 못한 것, 다음에 바꿀 것 ── */
+.sl-retro .col{position:absolute;top:322px;width:520px}
+.sl-retro .col h4{font-size:22px;font-weight:800;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.sl-retro .col .i{padding:24px 0;border-bottom:1px solid var(--line)}
+.sl-retro .col .i .num{font-size:44px}
+.sl-retro .col .i .num small{font-size:22px;font-weight:700}
+.sl-retro .col .i p{font-size:19px;line-height:1.5;color:var(--sub);font-weight:500;margin-top:8px}
+.sl-retro .col .i p b{color:var(--ink)}
+.sl-retro .col .i b.t{display:block;font-size:22px;font-weight:800;letter-spacing:-.015em}
+.sl-retro .nx{left:1240px;top:322px;width:592px;height:476px;background:var(--ink);color:#fff;border-radius:28px;padding:34px 38px}
+.sl-retro .nx h4{font-size:22px;font-weight:800;color:#fff}
+.sl-retro .nx .i{display:grid;grid-template-columns:40px 1fr;margin-top:32px}
+.sl-retro .nx .i .n{font-size:22px;font-weight:800;color:var(--pt)}
+.sl-retro .nx .i b{display:block;font-size:23px;font-weight:800;letter-spacing:-.018em;line-height:1.4}
+.sl-retro .nx .i p{font-size:18px;line-height:1.52;color:#A9AFB8;font-weight:500;margin-top:6px}
+.sl-retro .one{left:88px;top:868px;width:1744px;border-top:2px solid var(--ink);padding-top:20px;font-size:25px;font-weight:700;letter-spacing:-.018em;line-height:1.45}
+.sl-retro .one span{color:var(--pt-ink)}
+
+/* ── 표지: 왼쪽에 사람(이름, 한 문장, 읽기 안내, 연락처), 오른쪽에 프로젝트. 개요 장과 겹치는 것(역할 문장, 숫자, 기간)은 넣지 않는다 ── */
+.sl-cover .role{left:88px;top:132px;font-size:26px;font-weight:700;color:var(--pt-ink);letter-spacing:-.01em}
+.sl-cover .me{left:84px;top:170px;font-size:116px;line-height:1.1;font-weight:800;letter-spacing:-.045em}
+.sl-cover .one{left:88px;top:334px;width:880px;font-size:46px;line-height:1.32;font-weight:800;letter-spacing:-.03em}
+.sl-cover .one em{font-style:normal;color:var(--pt)}
+.sl-cover .str{left:88px;top:540px;width:880px}
+.sl-cover .str .lab{margin-bottom:12px}
+.sl-cover .sr{display:grid;grid-template-columns:30px 1fr auto;column-gap:10px;align-items:center;min-height:68px;padding:10px 0;border-top:1px solid var(--line);font-size:22px;line-height:1.4;font-weight:600;letter-spacing:-.014em}
+.sl-cover .sr:last-child{border-bottom:1px solid var(--line)}
+.sl-cover .sr>b{font-weight:800;font-size:18px;color:var(--pt-ink)}
+.sl-cover .sr .go{display:flex;gap:6px}
+.sl-cover .sr .go a{font-size:15px;font-weight:700;color:var(--sub);background:var(--stage);border-radius:8px;padding:5px 10px;white-space:nowrap}
+.sl-cover .ct{left:88px;bottom:104px;width:880px;border-top:2px solid var(--ink);padding-top:20px;display:grid;grid-template-columns:104px 1fr;column-gap:14px;row-gap:10px;font-size:20px;line-height:1.5}
+.sl-cover .ct dt{color:var(--mute);font-weight:600}
+.sl-cover .ct dd{font-weight:500;display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center}
+.sl-cover .ct .todo{color:var(--mute);border:1.5px dashed #C9CDD3;border-radius:8px;padding:2px 10px;font-size:17px;text-decoration:none}
+.sl-cover .shelf{position:absolute;left:1010px;top:128px;width:822px;height:848px;background:var(--stage);border-radius:28px;padding:34px 36px 36px}
+.sl-cover .shelf .lab{margin-bottom:16px}
+.sl-cover .pj{position:relative;background:#fff;border-radius:22px;height:740px;padding:0 40px 0 366px;display:flex;flex-direction:column;justify-content:center}
+.sl-cover .pj .phone{left:52px;top:50%;margin-top:-292px;width:270px;height:584px}
+.sl-cover .pj .nm{font-size:22px;font-weight:700;color:var(--pt-ink);letter-spacing:-.01em}
+.sl-cover .pj h3{font-size:34px;line-height:1.3;font-weight:800;letter-spacing:-.028em;margin-top:10px}
+.sl-cover .pj .open{display:inline-flex;align-items:center;align-self:flex-start;gap:8px;margin-top:32px;height:46px;padding:0 20px;border-radius:23px;background:var(--ink);color:#fff;font-size:18px;font-weight:700}

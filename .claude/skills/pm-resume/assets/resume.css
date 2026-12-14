@@ -1,0 +1,66 @@
+/* 이력서. A4, 한 단, 글꼴 하나, 강조색 하나(공용 포트폴리오와 같은 값).
+   글꼴(Wanted Sans)은 내보내기 도구(pm-resume 스킬 scripts/build.cjs)가 pm-portfolio 스킬의 글꼴 파일로 넣는다.
+   PDF에서 깨지므로 흐림이 있는 box-shadow와 filter를 쓰지 않는다. */
+:root{--ink:#14161A;--sub:#565C66;--mute:#8A909A;--line:#E3E5E9;--pt:#FF5A1F}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4;margin:15mm 17mm 14mm}
+html{font-size:9.6pt}
+body{font-family:"Wanted Sans","Pretendard",sans-serif;color:var(--ink);line-height:1.56;word-break:keep-all;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"ss06" 1}
+a{color:inherit;text-decoration:none}
+b{font-weight:700}
+
+/* 머리 */
+.head{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:9pt;border-bottom:1.4pt solid var(--ink)}
+.head h1{font-size:21pt;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.head h1 span{font-size:10.5pt;font-weight:600;color:var(--sub);margin-left:8pt;letter-spacing:0}
+.contact{text-align:right;font-size:8.8pt;color:var(--sub);line-height:1.6}
+
+.intro{margin-top:10pt;font-size:9.9pt;line-height:1.66}
+.intro .lead{font-weight:700;font-size:11pt;letter-spacing:-.01em;margin-bottom:3pt}
+
+/* 구역 */
+h2{margin-top:13pt;padding-bottom:3.5pt;border-bottom:.6pt solid var(--line);font-size:9.2pt;font-weight:700;color:var(--pt);letter-spacing:.02em}
+.item{margin-top:8pt;break-inside:avoid}
+.keep{break-inside:avoid}
+.item .t{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
+.item .t h3{font-size:10.8pt;font-weight:700;letter-spacing:-.01em}
+.item .t h3 span{font-weight:500;color:var(--sub);font-size:9.4pt;margin-left:6pt}
+.item .t .when{font-size:8.8pt;color:var(--sub);white-space:nowrap;font-weight:500}
+.item .meta{font-size:8.8pt;color:var(--sub);margin-top:1pt}
+.item .meta a{border-bottom:.5pt solid #C9CDD3}
+
+/* 문제, 한 일, 결과 */
+.rows{margin-top:4pt;display:grid;grid-template-columns:30pt 1fr;column-gap:8pt;row-gap:2.6pt}
+.rows .k{font-size:8.4pt;font-weight:700;color:var(--mute);padding-top:.9pt;white-space:nowrap}
+.rows .v{font-size:9.5pt}
+
+/* 짧은 줄 묶음: 교육, 학력, 수상, 도구 */
+.lines{margin-top:6pt;display:grid;grid-template-columns:1fr auto;column-gap:10pt;row-gap:5pt}
+.lines .l b{font-weight:700}
+.lines .l small{display:block;font-size:8.9pt;color:var(--sub);line-height:1.5}
+.lines .r{font-size:8.8pt;color:var(--sub);white-space:nowrap;text-align:right;font-weight:500}
+.tools{margin-top:6pt;display:grid;grid-template-columns:52pt 1fr;column-gap:8pt;row-gap:2pt;font-size:9.4pt}
+.tools .k{font-size:8.4pt;font-weight:700;color:var(--mute);padding-top:.9pt}
+
+.intro{font-size:9.5pt;line-height:1.6}
+h2{font-size:10pt;font-weight:800}
+.item{margin-top:11pt}
+.item .t h3{font-size:11pt}
+.item .t h3 span{font-size:9.5pt}
+.item .meta,.item .t .when,.contact,.lines .l small,.lines .r{font-size:8.7pt}
+.item .meta .role{color:var(--ink);font-weight:600}
+.contact a{border-bottom:.5pt solid #C9CDD3}
+.rows{row-gap:.6pt}
+.rows .k:not(:empty),.rows .k:not(:empty) + .v{margin-top:5pt}
+.rows .k:first-child,.rows .k:first-child + .v{margin-top:0}
+.rows .k{color:#6B717B;font-size:8.7pt}
+.v.li{padding-left:8pt;text-indent:-8pt}
+.v.li::before{content:"·";display:inline-block;width:8pt;text-indent:0;color:var(--sub)}
+.bul{margin-top:4pt;display:grid;row-gap:1.5pt;font-size:9.5pt}
+.rows .v,.intro p,.bul .v{text-wrap:pretty}
+.nw{white-space:nowrap}
+
+dl.contact{display:grid;grid-template-columns:auto auto;column-gap:9pt;row-gap:1.5pt;text-align:left;font-size:8.9pt;line-height:1.45}
+dl.contact dt{color:var(--mute);font-weight:600;font-size:8.2pt;padding-top:.6pt}
+dl.contact dd{color:var(--ink);font-weight:500}
+dl.contact a{border-bottom:0}

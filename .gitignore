@@ -1,0 +1,8 @@
+/workspace/
+out/
+node_modules/
+private.json
+.claude/hooks/readonly-repos.txt
+.claude/settings.local.json
+/examples/sample-project/fonts/
+__pycache__/

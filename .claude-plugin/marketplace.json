@@ -1,0 +1,14 @@
+{
+  "name": "pm-portfolio",
+  "owner": {
+    "name": "PM Portfolio Agent"
+  },
+  "plugins": [
+    {
+      "name": "pm-portfolio-agent",
+      "source": "./",
+      "description": "PM 포트폴리오와 이력서 제작을 원본 확인부터 공고 맞춤까지 안내합니다."
+    }
+  ],
+  "description": "PM 포트폴리오·이력서 제작용 Claude Code 플러그인"
+}

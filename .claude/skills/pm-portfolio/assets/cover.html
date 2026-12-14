@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>이름 PM 포트폴리오</title>
+<link rel="stylesheet" href="deck.css">
+</head><body>
+
+<!-- 포트폴리오 표지. 프로젝트 장표를 붙일 때 장 ID를 표지 링크와 일치시킨다.
+     길 표시와 쪽 번호가 없다. 프로젝트 덱은 내보낼 때 뒤에 붙인다:
+     node .claude/skills/pm-portfolio/scripts/render.cjs workspace/cover/deck.html --append workspace/<프로젝트>/deck.html --pdf --scale 2 --name portfolio.pdf
+     다음 장(개요)에 있는 역할 문장, 기간, 숫자는 넣지 않는다. href의 #project-N은 프로젝트 덱의 장 id, 링크의 글은 길 표시의 이름이다.
+     연락처는 같은 폴더의 private.json(git 제외)에 {"email": "...", "phone": "..."}로 두면 내보낼 때 채워진다. -->
+<section id="cover" class="slide sl-cover">
+  <div class="a role">PM 포트폴리오</div>
+  <div class="a me">이름</div>
+  <div class="a one">무엇을 <em>어떻게 하는</em><br><em>PM인지</em> 한 문장</div>
+  <div class="a str">
+    <div class="lab">이 포트폴리오에서 볼 수 있는 것</div>
+    <div class="sr"><b>1</b><span>읽는 사람이 물을 만한 것</span><span class="go"><a href="#project-3">장 이름</a></span></div>
+    <div class="sr"><b>2</b><span>읽는 사람이 물을 만한 것</span><span class="go"><a href="#project-5">장 이름</a></span></div>
+    <div class="sr"><b>3</b><span>읽는 사람이 물을 만한 것</span><span class="go"><a href="#project-7">장 이름</a></span></div>
+  </div>
+  <dl class="a ct">
+    <dt>연락처</dt><dd><a class="lk todo" data-fill="email" data-href="mailto:{}">이메일</a><span class="todo" data-fill="phone">전화번호</span></dd>
+    <dt>링크</dt><dd><a class="lk" href="https://example.com">링크</a></dd>
+  </dl>
+  <div class="shelf">
+    <div class="lab">프로젝트</div>
+    <div class="pj">
+      <div class="phone"><img alt="대표 화면(개요 장과 다른 화면)"></div>
+      <div class="nm">프로젝트 이름</div>
+      <h3>무엇을 하는 서비스인지<br>한 줄</h3>
+      <a class="open" href="#project-1">프로젝트 보기 →</a>
+    </div>
+  </div>
+</section>
+
+</body></html>

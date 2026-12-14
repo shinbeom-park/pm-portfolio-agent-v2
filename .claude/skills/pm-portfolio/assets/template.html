@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>이름 PM 포트폴리오: 프로젝트</title>
+<!-- 이 파일과 deck.css를 workspace/<프로젝트>/로 복사해 시작한다. 글꼴은 render.cjs가 fonts/로 옮긴다.
+     장 유형별 뼈대다. 저장소 루트의 examples/sample-project/deck.html에서 작성 예시를 확인한다.
+     같은 스킬의 references/storyline.md, references/reader-rules.md, references/design.md를 적용한다.
+     위 줄의 길 표시(.trail)는 이 덱의 장 목록에 맞게 고치고, 지금 장에 class="on"을 붙인다. -->
+<link rel="stylesheet" href="deck.css">
+</head><body>
+<!-- 인용이 필요한 장에만 작은 각주(<div class="src">…</div>)를 넣는다. -->
+
+<!-- 1. 개요: 무슨 서비스이고 이 사람은 무엇을 했나 -->
+<!-- 표지에서 이 덱의 장을 가리키려면 장마다 id를 적는다(예: section 태그에 id="project-1"). 덱마다 겹치지 않는 앞글자를 쓴다. -->
+<section class="slide sl-overview">
+  <div class="top"><div class="who">이름<span>PM 포트폴리오</span></div>
+    <div class="trail"><i class="on">개요</i><i>흐름</i><i>문제</i><i>1차</i><i>2차</i><i>방식</i><i>데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="a name">프로젝트 이름</div>
+  <div class="a title">서비스가 무엇인지<br>한 문장(두 줄 안)</div>
+  <dl class="a meta">
+    <dt>기간</dt><dd>2026.00 ~ 2026.00 (어떤 프로젝트, 몇 명)</dd>
+    <dt>담당 역할</dt><dd>
+      <!-- 묶음 이름(구현, 데이터, 운영 등) + 한 줄 + 그 일에 쓴 도구. 업무와 연결되는 도구를 표시한다 -->
+      <div class="rr"><b>구현</b><span>무엇을 만들었는지 짧게</span><span class="tl"><i>도구</i><i>도구</i></span></div>
+      <div class="rr"><b>데이터</b><span>무엇을 설계하고 구축했는지</span><span class="tl"><i>도구</i></span></div>
+      <div class="rr"><b>운영</b><span>맡은 역할 이름</span><span class="tl"><i>도구</i></span></div>
+    </dd>
+    <dt>링크</dt><dd>서비스 주소 &nbsp;|&nbsp; 저장소 주소</dd>
+  </dl>
+  <div class="a nums">
+    <!-- 지표 예시 영역. 각 값에 측정 대상과 기준을 표시한다. -->
+    <div><div class="num">0,000<small>명</small></div><p>짧은 이름<span>기준이나 풀이</span></p></div>
+    <div><div class="num">0<small>번</small></div><p>짧은 이름<span>기준이나 풀이</span></p></div>
+    <div><div class="num">000<small>건</small></div><p>짧은 이름<span>기준이나 풀이</span></p></div>
+    <div><div class="num" style="color:var(--pt)">00<small>건</small></div><p>지원자 몫의 숫자<span>기준이나 풀이</span></p></div>
+  </div>
+  <div class="stage"></div>
+  <div class="phone sm" style="left:1036px;top:278px;width:216px;height:467px"><img alt="화면 1"></div>
+  <div class="phone" style="left:1276px;top:198px;width:290px;height:628px"><img alt="대표 화면"></div>
+  <div class="phone sm" style="left:1590px;top:278px;width:216px;height:467px"><img alt="화면 3"></div>
+  <div class="a cap"><i>실제 운영 화면</i>화면이 보여 주는 흐름 한 줄</div>
+  <div class="pg">1</div>
+</section>
+
+<!-- 2. 전체 흐름: 사이클(또는 단계)마다 문제, 만든 것, 결과, 역할 -->
+<section class="slide sl-cycles">
+  <div class="top"><div class="who">프로젝트<span>프로젝트 전체 흐름</span></div>
+    <div class="trail"><i>개요</i><i class="on">흐름</i><i>문제</i><i>1차</i><i>2차</i><i>방식</i><i>데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="h">프로젝트가 흘러간 방식을<br><em>강조할 한 구절</em>과 함께 결론으로</div>
+  <div class="a grid">
+    <div class="hd"></div>
+    <!-- 기간은 기획 시작부터 측정 종료까지. 측정 기간은 아래에 작게 -->
+    <div class="hd c"><div class="cy"><b>1차</b><span>2026.00.00 ~ 00.00</span></div><div class="ms">측정 00.00 ~ 00.00</div></div>
+    <div class="hd c"><div class="cy"><b>2차</b><span>00.00 ~ 00.00</span></div><div class="ms">측정 00.00 ~ 00.00</div></div>
+    <div class="hd c"><div class="cy"><b>3차</b><span>00.00 ~ 00.00</span></div><div class="ms">운영 반영 00.00</div></div>
+
+    <div class="rh">풀려던 문제</div>
+    <div class="c q">문제를 사용자 쪽 문장으로,<br>뜻이 끊기는 곳에서 줄바꿈</div>
+    <div class="c q">앞 사이클의 결과가 낳은 문제</div>
+    <div class="c q">그다음 문제</div>
+
+    <div class="rh">만든 것</div>
+    <div class="c m">만든 것을 읽는 사람의 말로</div>
+    <div class="c m">팀 안의 이름은 풀어서(무슨 화면인지)</div>
+    <div class="c m">무엇을 어디에 넣었는지</div>
+
+    <div class="rh">결과 데이터</div>
+    <!-- 측정 값의 강조 스타일은 .hot이며 아래 행은 후속 과제를 표시한다 -->
+    <div class="c"><div class="d"><div><div class="num">00.0<small>%</small></div><p>무엇의 비율</p></div><div class="hot"><div class="num">0<small>%</small></div><p>병목인 숫자</p></div></div>
+      <div class="nx"><i>결과를 보니</i>다음 문제가 된 발견</div></div>
+    <div class="c"><div class="d"><div class="hot"><div class="num">00.0<small>%</small></div><p>병목</p></div><div><div class="num">00.0<small>%</small></div><p>잘 된 곳</p></div></div>
+      <div class="nx"><i>결과를 보니</i>다음 문제가 된 발견</div></div>
+    <!-- 재지 못했으면 이유와 해 둔 준비를 함께 -->
+    <div class="c"><div class="q3">재지 못한 이유를 사실대로</div><div class="m2">측정을 위해 해 둔 것</div></div>
+
+    <div class="rh me">담당 역할</div>
+    <!-- 역할 레이블 영역 -->
+    <div class="c me"><div class="chips"><span>역할</span><span>한 일</span></div></div>
+    <div class="c me"><div class="chips"><span>역할</span><span>한 일</span><span>한 일</span></div></div>
+    <div class="c me last"><div class="chips"><span>한 일</span></div></div>
+  </div>
+  <div class="pg">2</div>
+</section>
+
+<!-- 3. 문제 정의: 문제 상황 → 문제 정의 → 가설과 해결안 선택 -->
+<section class="slide sl-problem">
+  <div class="top"><div class="who">프로젝트<span>문제 정의와 가설</span></div><div class="trail"><i>개요</i><i>흐름</i><i class="on">문제</i><i>1차</i><i>2차</i><i>방식</i><i>데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="h">사용자가 겪는 문제를 <em>사용자의 말로</em><br>결론 문장으로</div>
+  <div class="a lab lb">문제 상황</div>
+  <div class="a facts">
+    <div class="fact"><div class="num">00.0<small>%</small></div><p>숫자가 뜻하는 것 한 줄</p></div>
+    <div class="fact"><div class="num">00.0<small>%</small></div><p>숫자가 뜻하는 것 한 줄</p></div>
+    <div class="fact"><div class="num" style="color:var(--pt)">+00<small>%</small></div><p>문제의 핵심에 가장 가까운 숫자</p></div>
+  </div>
+  <div class="flow-arrow" style="left:805px;top:468px"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="a pb">
+    <div class="lab">문제 정의</div>
+    <div class="st">팀이 정한 문제 정의 문장</div>
+    <div class="swap">
+      <div class="bx"><span>어떤 상황일 때</span>사용자가 못 하는 것</div>
+      <div class="x">두 상황을<br>잇는 원인</div>
+      <div class="bx"><span>다른 상황일 때</span>사용자가 못 하는 것</div>
+    </div>
+  </div>
+  <div class="a hy">
+    <div><h4>가설</h4><p><b>무엇을 하면</b><br>사용자가 어떻게 할 것이다.</p></div>
+    <div><h4>해결안 몇 개 중 선택</h4><p><b>채택: 고른 해결안</b></p>
+      <div class="alt"><b>채택하지 않은 해결안</b>해결안: 고르지 않은 이유<br>해결안: 고르지 않은 이유</div></div>
+  </div>
+  <div class="a rl" style="top:790px"><span class="tag team">팀 공동</span><span>팀이 함께 한 것</span></div>
+  <div class="a rl" style="top:834px"><span class="tag me">담당</span><span>지원자가 한 것(날짜)</span></div>
+  <div class="pg">3</div>
+</section>
+
+<!-- 4. 첫 검증: 퍼널과 사용자 목소리 → 다시 정의한 문제 -->
+<section class="slide sl-verify">
+  <div class="top"><div class="who">프로젝트<span>1차 검증과 문제 재정의</span></div><div class="trail"><i>개요</i><i>흐름</i><i>문제</i><i class="on">1차</i><i>2차</i><i>방식</i><i>데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="h">잘 된 숫자와,<br><em>문제가 된 숫자</em>를 한 문장으로</div>
+  <div class="a fnh">그래프의 이름<span>무엇을 잰 것인지</span></div>
+  <div class="a fn">
+    <!-- 막대 너비는 값에 비례(100% = 560px). 문제가 된 단계만 .hot -->
+    <div class="row"><div class="nm">단계</div><div class="bar" style="width:560px"><b>100%</b></div></div>
+    <div class="row"><div class="nm">단계</div><div class="bar" style="width:376px"><b>00.0%</b></div></div>
+    <div class="row hot"><div class="nm">단계</div><div class="bar" style="width:55px"><b>0.0%</b></div>
+      <div class="gap">여기서 무슨 일이<br>일어났는지</div></div>
+  </div>
+  <div class="a voice">
+    <p>"사용자의 말을 원문 그대로.<br><b>핵심 문장은 굵게.</b>"</p>
+    <span>누구의 말인지, 날짜</span>
+  </div>
+  <div class="flow-arrow" style="left:916px;top:505px"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="a re">
+    <h4>데이터를 읽고 문제를 다시 정의했습니다</h4>
+    <div class="v v1"><span>처음 문제</span>처음 문제 정의</div>
+    <div class="two">
+      <div class="v"><span>다음 문제 ①</span>다시 정의한 문제<small><i>해결 방향</i>무엇으로 풀기로 했는지</small></div>
+      <div class="v"><span>다음 문제 ②</span>다시 정의한 문제<small><i>해결 방향</i>무엇으로 풀기로 했는지</small></div>
+    </div>
+  </div>
+  <div class="a mine">
+    <!-- 꼬리표는 한 줄을 차지하고 본문은 그 아래에서 시작한다 -->
+    <span class="tag me">담당</span>
+    <p><b>한 일의 이름.</b> 어떤 상황이었고, 무엇을 제안했고, 어떻게 됐는지. 팀도 같은 문제를 보고 있었으면 그렇게 쓴다.</p>
+  </div>
+  <div class="pg">4</div>
+</section>
+
+<!-- 5. 만든 제품: 실제 화면 넷과 한 줄 설명 -->
+<section class="slide sl-product">
+  <div class="top"><div class="who">프로젝트<span>2차 제품</span></div><div class="trail"><i>개요</i><i>흐름</i><i>문제</i><i>1차</i><i class="on">2차</i><i>방식</i><i>데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="h">전에는 어땠던 것을,<br><em>무엇으로</em> 다시 만들었습니다</div>
+  <div class="stage"></div>
+  <div class="phone sm ph" style="left:181px"><img alt="화면"></div>
+  <div class="phone sm ph" style="left:617px"><img alt="화면"></div>
+  <div class="phone sm ph" style="left:1053px"><img alt="화면"></div>
+  <div class="phone sm ph" style="left:1489px"><img alt="화면"></div>
+  <div class="cap" style="left:181px"><b><i>1</i>화면 이름</b><p>문제의 어느 부분에 답하는지 한 줄</p></div>
+  <div class="cap" style="left:617px"><b><i>2</i>화면 이름</b><p>한 줄</p></div>
+  <div class="cap" style="left:1053px"><b><i>3</i>화면 이름</b><p>한 줄</p></div>
+  <div class="cap" style="left:1489px;width:340px"><b><i>4</i>화면 이름</b><p>한 줄</p></div>
+  <div class="roles"><span class="t"><span class="tag me">담당</span>지원자가 만든 범위와 반영 날짜</span><span class="t"><span class="tag team">팀</span>팀이 정한 것</span><span class="t"><span class="tag team">디자이너</span>다른 사람이 한 것</span></div>
+  <div class="pg">5</div>
+</section>
+
+<!-- 6. 만든 방식: 단계마다 누가 했는지, 실제 문서 둘 -->
+<section class="slide sl-method">
+  <div class="top"><div class="who">프로젝트<span>AI와 만든 방식</span></div><div class="trail"><i>개요</i><i>흐름</i><i>문제</i><i>1차</i><i>2차</i><i class="on">방식</i><i>데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="h">AI가 한 일과,<br><em>지원자가 한 일</em>을 가른 문장</div>
+  <div class="a steps">
+    <!-- AI가 한 단계에 .ai. 단계마다 누가 했는지(직접 판단, AI가 작성, 직접 확인) -->
+    <div class="st"><div class="n">1</div><h4>단계 이름</h4><p>무엇을 했는지 한두 줄</p><span class="who">직접 판단</span></div>
+    <div class="st"><div class="n">2</div><h4>단계 이름</h4><p>한두 줄</p><span class="who">직접 판단</span></div>
+    <div class="st ai"><div class="n">3</div><h4>AI가 한 단계</h4><p>규모를 숫자로</p><span class="who">AI가 작성</span></div>
+    <div class="st"><div class="n">4</div><h4>단계 이름</h4><p>한두 줄</p><span class="who">직접 확인</span></div>
+    <div class="st"><div class="n">5</div><h4>단계 이름</h4><p>한두 줄</p><span class="who">직접 확인</span></div>
+  </div>
+  <div class="doc" style="left:88px;width:860px">
+    <h5>실제 문서 이름<span>실제 문서 일부, 날짜</span></h5>
+    <div class="paper qa">
+      <div class="r"><b>항목</b><span>문서에 적힌 내용</span><i>결과</i></div>
+      <div class="r"><b>항목</b><span>문서에 적힌 내용</span><i>결과</i></div>
+      <div class="r"><b>항목</b><span>문서에 적힌 내용</span><i>결과</i></div>
+    </div>
+    <div class="cp">이 문서로 무엇을 했는지 한 문장.</div>
+  </div>
+  <div class="doc" style="left:972px;width:860px">
+    <h5>실제 문서 이름<span>실제 문서 일부, 날짜</span></h5>
+    <div class="paper sig">
+      <div class="r"><em style="background:#1FA971"></em><b>상황</b><span>어떻게 한다</span></div>
+      <div class="r"><em style="background:#F2B300"></em><b>상황</b><span>어떻게 한다</span></div>
+      <div class="r"><em style="background:#E5484D"></em><b>상황</b><span>어떻게 한다</span></div>
+    </div>
+    <div class="cp">이 문서로 무엇을 했는지 한 문장.</div>
+  </div>
+  <div class="pg">6</div>
+</section>
+
+<!-- 7. 지표 설계: 세 단계, 실제 대시보드, 정의를 고친 판단 하나 -->
+<section class="slide sl-data">
+  <div class="top"><div class="who">프로젝트<span>지표와 이벤트 설계</span></div><div class="trail"><i>개요</i><i>흐름</i><i>문제</i><i>1차</i><i>2차</i><i>방식</i><i class="on">데이터</i><i>3차</i><i>회고</i></div></div>
+  <div class="h">지표를 <em>무엇으로</em> 옮겨,<br>무엇을 할 수 있게 했습니다</div>
+  <div class="a lst">
+    <!-- 세 단계는 앞 단계의 산출물을 다음 단계가 쓰도록 이어 쓴다 -->
+    <div class="it"><div class="n">1</div><div><h4>점검</h4><p>무엇을 확인했고 <b>무엇이 비어 있었는지</b>.</p></div></div>
+    <div class="it"><div class="n">2</div><div><h4>설계</h4><p>무엇을 써서 팀과 무엇을 맞췄는지. 처음 나오는 용어는 괄호로 푼다.</p></div></div>
+    <div class="it"><div class="n">3</div><div><h4>구축</h4><p>2번의 산출물로 무엇을 만들었는지.</p></div></div>
+  </div>
+  <div class="a ev"><div class="num" style="color:var(--mute)">00<small>종</small></div><div class="ar">→</div><div class="num">00<small>종</small></div><p>전과 후가 무엇인지.<br>이 가운데 <b>지원자 몫이 얼마인지</b></p></div>
+  <div class="a win"><div class="bar"><i></i><i></i><i></i><span style="margin-left:10px">무엇의 화면인지 (기간)</span></div><img alt="대시보드"></div>
+  <div class="a fix">
+    <span class="tag me">지표 정의를 고친 판단</span>
+    <p>그대로 세면 <b>무엇이 섞이는지</b>, 그래서 정의를 어떻게 바꿨는지.</p>
+    <div class="fm"><em>지표 이름 =</em><span class="o">분자: 무엇을 센 수인지</span><span class="x">뺀 것</span><span style="background:none;padding:0 2px">÷</span><span>분모: 무엇을 센 수인지</span></div>
+  </div>
+  <div class="pg">7</div>
+</section>
+
+<!-- 8. 다음 결정: 퍼널 → 병목마다 근거 데이터와 채택 -->
+<section class="slide sl-decide">
+  <div class="top"><div class="who">프로젝트<span>2차 데이터와 3차 결정</span></div><div class="trail"><i>개요</i><i>흐름</i><i>문제</i><i>1차</i><i>2차</i><i>방식</i><i>데이터</i><i class="on">3차</i><i>회고</i></div></div>
+  <div class="h">막힌 곳이 어디가 아니라<br><em>어디</em>였습니다</div>
+  <div class="a fn">
+    <div class="row"><div class="nm">단계</div><div class="bar" style="width:520px"><b>000<small>세션</small></b></div></div>
+    <div class="row hot"><div class="nm">병목 단계</div><div class="bar" style="width:186px"><b>00.0%<small>000</small></b></div></div>
+    <div class="row"><div class="nm">단계</div><div class="bar" style="width:164px"><b>00.0%<small>000, 앞 단계의 00.0%</small></b></div></div>
+    <div class="row sub"><div class="nm">갈래</div><div class="bar" style="width:71px"><b>분모와 함께 00.0%</b></div></div>
+  </div>
+  <div class="a df" style="top:698px">* 팀 안의 이름: 무엇을 가리키는지</div>
+  <div class="a mt" style="top:734px"><span class="tag me">직접 정의한 지표</span><span>지표 이름들 (날짜)<small>왜 더했는지 한 줄</small></span></div>
+  <div class="a q14">
+    <h5>병목이 아님을 보이는 작은 그래프<span>값</span></h5>
+    <div class="dots"><i style="height:100%"></i><i style="height:95%"></i><i style="height:92%"></i><i style="height:90%"></i><i style="height:88%"></i></div>
+    <!-- 지표명과 값의 표시 영역 -->
+    <div class="dl"><span><i>처음</i><b>000세션</b></span><span><i>끝</i><b>000세션</b></span></div>
+  </div>
+  <div class="flow-arrow" style="left:910px;top:607px"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="dec" style="top:322px;height:290px">
+    <h4><span>병목 1</span>원인 가설</h4>
+    <dl class="g">
+      <dt>데이터</dt><dd>고치려는 숫자 <b class="pt">00.0%</b><i class="need">개선 필요</i></dd>
+      <dt>채택</dt><dd><b>채택한 해결안</b></dd>
+      <dt>제외한 안</dt><dd>무슨 안이었는지 한 줄<small>뺀 이유 한 줄</small></dd>
+    </dl>
+    <img alt="바뀐 화면">
+  </div>
+  <div class="dec" style="top:628px;height:312px">
+    <h4><span>병목 2</span>원인 가설</h4>
+    <dl class="g">
+      <dt>데이터</dt><dd>고치려는 숫자 <b class="pt">00.0%</b><i class="need">개선 필요</i></dd>
+      <dt>채택</dt><dd><b>채택한 해결안</b></dd>
+      <dt>제외한 안</dt><dd>무슨 안이었는지 한 줄<small>뺀 이유 한 줄</small></dd>
+      <dt>설계</dt><dd>지원자가 따로 챙긴 것</dd>
+    </dl>
+    <img alt="바뀐 화면">
+  </div>
+  <div class="roles"><span class="t"><span class="tag team">팀 공동</span>팀이 한 것</span><span class="t"><span class="tag me">담당</span>지원자가 한 것(날짜)</span><span class="t" style="color:var(--mute)">재지 못한 것이 있으면 사실대로</span></div>
+  <div class="pg">8</div>
+</section>
+
+<!-- 9. 결과와 회고: 확인한 것, 확인하지 못한 것, 다음에 바꿀 것 -->
+<section class="slide sl-retro">
+  <div class="top"><div class="who">프로젝트<span>결과와 회고</span></div><div class="trail"><i>개요</i><i>흐름</i><i>문제</i><i>1차</i><i>2차</i><i>방식</i><i>데이터</i><i>3차</i><i class="on">회고</i></div></div>
+  <div class="h">확인한 것, 확인하지 못한 것,<br><em>다음에 바꿀 것</em></div>
+  <div class="col" style="left:88px">
+    <h4>확인한 것</h4>
+    <div class="i"><div class="num">0,000<small>명</small></div><p>숫자가 뜻하는 것(기준)</p></div>
+    <!-- 목표값과 관측값을 표시하는 영역 -->
+    <div class="i"><div class="num">00.0<small>%</small></div><p><b>성과 문장.</b> 무엇의 비율인지(목표 00%)</p></div>
+  </div>
+  <div class="col" style="left:664px">
+    <h4>확인하지 못한 것</h4>
+    <div class="i"><b class="t">무엇</b><p>왜 확인하지 못했는지</p></div>
+    <div class="i"><b class="t">무엇</b><p>목표와 실제 값</p></div>
+  </div>
+  <div class="a nx">
+    <h4>다음에 바꿀 것</h4>
+    <!-- 후속 조치와 남은 검증 항목 -->
+    <div class="i"><div class="n">1</div><div><b>바꿀 행동</b><p>이번에 무엇이 모자랐는지</p></div></div>
+    <div class="i"><div class="n">2</div><div><b>바꿀 행동</b><p>이번에 무엇이 모자랐는지</p></div></div>
+    <div class="i"><div class="n">3</div><div><b>바꿀 행동</b><p>이번에 무엇이 모자랐는지</p></div></div>
+  </div>
+  <div class="a one">배운 한 가지를 한 문장으로,<br><span>핵심 구절</span>만 강조.</div>
+  <div class="pg">9</div>
+</section>
+
+</body></html>

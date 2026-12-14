@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(gh repo fork *)",
+      "Bash(gh repo fork)",
+      "mcp__github__fork_repository"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|mcp__.*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.claude/hooks/guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

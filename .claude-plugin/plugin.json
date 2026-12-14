@@ -1,0 +1,27 @@
+{
+  "name": "pm-portfolio-agent",
+  "version": "2.0.0",
+  "description": "노션 원본과 인터뷰를 바탕으로 공용 및 공고 맞춤 PM 포트폴리오와 이력서를 만듭니다.",
+  "skills": "./.claude/skills/",
+  "agents": [
+    "./.claude/agents/source-researcher.md",
+    "./.claude/agents/portfolio-reviewer.md",
+    "./.claude/agents/portfolio-fact-checker.md"
+  ],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|mcp__.*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/.claude/hooks/guard.py\""
+          }
+        ]
+      }
+    ]
+  },
+  "author": {
+    "name": "PM Portfolio Agent"
+  }
+}

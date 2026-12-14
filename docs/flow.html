@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>PM 포트폴리오 에이전트 작업 흐름</title>
+<style>
+  @font-face {
+    font-family: "Wanted Sans";
+    src: url("../.claude/skills/pm-portfolio/assets/fonts/WantedSans-500.woff2");
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: "Wanted Sans";
+    src: url("../.claude/skills/pm-portfolio/assets/fonts/WantedSans-700.woff2");
+    font-weight: 700;
+  }
+  * { box-sizing: border-box; }
+  body {
+    width: 1000px;
+    margin: 0;
+    padding: 30px 36px;
+    background: white;
+    color: #101c39;
+    font: 700 17px/1.4 "Wanted Sans", sans-serif;
+    word-break: keep-all;
+  }
+  section { display: grid; grid-template-columns: 96px 1fr; align-items: center; }
+  h2 { font-size: 16px; color: #647394; margin: 0; }
+  .row { display: flex; gap: 10px; text-align: center; }
+  .row > div { padding: 13px 0; flex: 1; border: 1px solid; border-radius: 10px; }
+  .inputs > div { background: #F5F7FA; border-color: #dbe2ee; }
+  .inputs > div:first-child { color: #2F5BEA; border-color: #2F5BEA; }
+  .down {
+    margin: 10px 0 16px 506px;
+    width: 12px;
+    height: 12px;
+    border: solid #90a9ff;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+  }
+  .process { border: 1px solid #c3d1ff; border-radius: 14px; background: #f9faff; }
+  ol { display: flex; list-style: none; margin: 0; padding: 21px 0; }
+  li { flex: 1; position: relative; text-align: center; }
+  li::before {
+    content: counter(list-item);
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    margin: 0 auto 9px;
+    border-radius: 50%;
+    background: #2F5BEA;
+    color: white;
+  }
+  li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: calc(50% + 24px);
+    width: calc(100% - 48px);
+    border-top: 2px solid #c6d4ff;
+  }
+  .production { font-size: 16px; }
+  .production li::before { color: #2F5BEA; background: #e3eaff; }
+  .finish { display: flex; align-items: center; gap: 12px; text-align: center; }
+  .finish div { flex: 1; border-radius: 10px; padding: 12px 0; border: 1px solid #192850; }
+  .finish span { color: #2F5BEA; font-size: 22px; }
+  small { display: block; font-size: 15px; font-weight: 500; color: #51607b; margin-top: 3px; }
+</style>
+<body>
+<section>
+  <h2>원본</h2>
+  <div class="row inputs">
+    <div>노션 연결(필수)</div><div>GitHub 연결</div>
+  </div>
+</section>
+<div class="down"></div>
+<section>
+  <h2>시작</h2>
+  <div class="process">
+    <ol>
+      <li>연결 확인</li><li>프로젝트 찾기</li><li>목록 확인</li><li>추천안 선택</li><li>사실 기록·인터뷰</li>
+    </ol>
+  </div>
+</section>
+<div class="down"></div>
+<section>
+  <h2>장표 제작</h2>
+  <div class="process">
+    <ol class="production">
+      <li>원본 읽기</li><li>실물 모으기</li><li>구성</li><li>제작</li><li>리뷰</li><li>사실 대조</li><li>윤문·내보내기</li>
+    </ol>
+  </div>
+</section>
+<div class="down"></div>
+<section>
+  <h2>결과물</h2>
+  <div class="finish">
+    <div>공용 포트폴리오<small>PDF 검토·수정·확정</small></div>
+    <span>→</span>
+    <div>공용 이력서<small>기존 이력서·인터뷰 → 검토·확정</small></div>
+    <span>→</span>
+    <div>공고 맞춤 포트폴리오·이력서<small>공고 분석 · 선택·순서·강조 조정</small></div>
+  </div>
+</section>
+</body>
+</html>

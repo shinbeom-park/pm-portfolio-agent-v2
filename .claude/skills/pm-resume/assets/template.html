@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>이름 이력서</title>
+<link rel="stylesheet" href="resume.css">
+</head>
+<body>
+<!-- 항목별 작성과 서식은 이력서 스킬의 references/writing.md 및 references/layout.md를 적용한다.
+     연락처 값은 여기에 적지 않는다. data-private 자리는 내보낼 때 private.json(git 제외)에서 채운다.
+     숫자와 단위, 짧은 꼬리는 <span class="nw">…</span>로 묶어 줄이 바뀌어도 함께 있게 한다. -->
+
+<header class="head">
+  <h1>이름<span>PM</span></h1>
+  <dl class="contact">
+    <dt>이메일</dt><dd data-private="email">이메일</dd>
+    <dt>연락처</dt><dd data-private="phone">전화번호</dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/아이디">github.com/아이디</a></dd>
+  </dl>
+</header>
+
+<!-- 소개: PM 역량을 보여 주는 경험과 확인한 결과를 요약한다. -->
+<section class="intro">
+  <p class="lead">PM 역량을 보여 주는 경험 요약.</p>
+  <p>프로젝트 A에서 판단하고 한 일과 그 결과. 프로젝트 B에서 한 일. 직무와 먼 경력에서 한 일과 <span class="nw">전후 숫자</span>.</p>
+</section>
+
+<h2>프로젝트</h2>
+
+<!-- 프로젝트 하나: 머리 줄(이름, 서비스 한 줄, 기간), 메타 줄(인원과 어디서, 맡은 역할 굵게, 서비스 규모, 주소), 문제·한 일·결과 -->
+<div class="item">
+  <div class="t"><h3>프로젝트 이름<span>서비스 한 줄 설명</span></h3><div class="when">YYYY.MM ~ MM</div></div>
+  <div class="meta">팀 N명(어디서) · <span class="role">맡은 역할</span> · 서비스 규모(기준과 함께) · <a href="https://example.com">example.com</a></div>
+  <div class="rows">
+    <div class="k">문제</div><div class="v">누가 무엇을 할 수 없었나</div>
+    <div class="k">한 일</div><div class="v li">지원자가 판단하고 한 일(일이 일어난 순서로)</div>
+    <div class="k"></div><div class="v li">두 번째 한 일</div>
+    <div class="k">결과</div><div class="v li">숫자와 기준선(분모, 기간, 목표)</div>
+    <div class="k"></div><div class="v li">그 데이터로 팀이 정한 것</div>
+  </div>
+</div>
+
+<!-- 직무와 먼 경력: 칸 없이 가운뎃점 서너 줄(원인, 한 일, 결과, 인정). 쪽 사이에서 갈리지 않게 .keep -->
+<section class="keep">
+<h2>경력</h2>
+
+<div class="item">
+  <div class="t"><h3>회사 이름<span>업종 · 고용 형태</span></h3><div class="when">YYYY.MM ~ YYYY.MM</div></div>
+  <div class="meta">맡은 일과 기간 · 병역처럼 겹치는 기간</div>
+  <div class="bul">
+    <div class="v li">원인</div>
+    <div class="v li">한 일</div>
+    <div class="v li">결과</div>
+  </div>
+</div>
+</section>
+
+<h2>교육 · 학력</h2>
+
+<div class="lines">
+  <div class="l"><b>교육 과정 이름</b><small>배운 것 가운데 프로젝트로 설명할 수 있는 것, <span class="nw">과정 이름(시간)</span><br>팀 프로젝트: 이름, 이름</small></div><div class="r">YYYY.MM ~ YYYY.MM</div>
+  <div class="l"><b>학교 학과 학위</b><small>직무와 관련된 이수 내용</small></div><div class="r">YYYY.MM ~ YYYY.MM</div>
+</div>
+
+<h2>수상</h2>
+
+<div class="lines">
+  <div class="l"><b>상 이름(부문, 등급, 팀 수상인지)</b><small>대회 이름 · 프로젝트</small></div><div class="r">YYYY.MM</div>
+</div>
+
+<h2>도구</h2>
+
+<!-- 본문에 쓴 장면이 있는 도구 -->
+<div class="tools">
+  <div class="k">데이터</div><div>도구, 도구</div>
+  <div class="k">AI 개발</div><div>도구, 도구</div>
+  <div class="k">기획 · 협업</div><div>도구, 도구</div>
+</div>
+
+</body>
+</html>
